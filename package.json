@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^0.574.0",
+    "node-fetch": "^3.3.2",
+    "qrcode.react": "^4.2.0",
+    "react-icons": "^5.5.0",
+    "react-qr-code": "^2.0.18",
+    "react-router-dom": "^7.13.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "name": "unified-prototype",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
